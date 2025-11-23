@@ -1,0 +1,17 @@
+name: MCY Super App Test
+options:
+  bundleIdPrefix: com.example
+targets:
+  MCY Super App Test:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - MCY Super App Test
+    settings:
+      base:
+        INFOPLIST_KEY_CFBundleDisplayName: "Super App"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        GENERATE_INFOPLIST_FILE: YES
+        DEVELOPMENT_TEAM: "" # Leave empty or set if known
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.MCY-Super-App-Test

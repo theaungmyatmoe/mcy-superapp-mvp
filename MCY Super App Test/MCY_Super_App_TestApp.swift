@@ -11,7 +11,7 @@ import SwiftUI
 struct MCY_Super_App_TestApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainView()
         }
     }
 }
